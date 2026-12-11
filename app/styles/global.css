@@ -1,0 +1,9 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+@import './shared/index.css';
+
+body {
+  @apply bg-grey-10 leading-[1.15];
+}
